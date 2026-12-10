@@ -685,7 +685,7 @@ TOOLGROUPS.forEach(gr => {
   w.append(h, grid); tg.append(w);
 });
 // Recursos gratis: pegar acá el link del formulario de MailerLite de cada uno. Mientras esté vacío, el botón abre WhatsApp.
-const RES_FORMS = {semanal:'', promos:'', orden:'', cierre:''};
+const RES_FORMS = {semanal:'https://preview.mailerlite.io/forms/2832871/206410789859361809/share', promos:'https://preview.mailerlite.io/forms/2832871/206410790670959833/share', orden:'https://preview.mailerlite.io/forms/2832871/206339524020667964/share', cierre:'https://preview.mailerlite.io/forms/2832871/206339523276178946/share'};
 const RES_NAMES = {semanal:'el planner semanal', promos:'el plan de promo', orden:'el checklist de orden', cierre:'el checklist de cierre de mes'};
 document.querySelectorAll('[data-res]').forEach(a => { const k = a.dataset.res; a.href = RES_FORMS[k] || ('https://wa.me/' + WA + '?text=' + encodeURIComponent('¡Hola! Quiero recibir ' + RES_NAMES[k] + ' (gratis).')); });
 // Link de agenda para consultas gratis de 15 min (Google Calendar). Completar y el botón aparece en el Inicio.
